@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kevonne Consult</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="design.css">
+  <script defer src="main.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+ <nav class="navbar">
+    <div class="logo">
+      <img src="images/Logo.png" alt="Logo" />
+    </div>
+    <button class="menu-icon" type="button" aria-controls="navLinks" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT US</a></li>
+      <li><a href="solution.html">OUR SOLUTIONS</a></li>
+      <li class="dropdown">
+      <a href="#">ENROLLMENT CENTERS ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="local.html">Local Centers</a></li>
+        <li><a href="diaspora.html">Diaspora Centers</a></li>
+      </ul>
+    </li>
+      <li><a href="contact.html">CONTACT US</a></li>
+    </ul>
+  </nav>
+    <img src="images/About1.jpeg" style="width: 100%; height: 500px; object-fit: cover; display: block;"   alt="About Image" class="about-img" />
+ <div class="about-container">
+
+    
+
+    
+      
+    <section id="about" class="about">
+    <h1 class="heading">about us</h1>
+        <div class="paragraphs">
+            <p>At Kevonne Consults Limited (KCL), we specialize in delivering end-to-end identity management and enterprise technology solutions that empower organizations to operate securely, efficiently, and with confidence.</p>
+            <p>With a combined 45+ years of hands-on expertise in research, policy, project management, and technology deployment, our team has built a reputation for providing cutting-edge solutions tailored to client needs.</p>
+            <p> From digital identity systems to legal-tech innovation, we are committed to delivering value, integrity, and sustainable impact.</p>
+<span id="dots">.</span>
+    
+
+    <span class="container1" id="moreText" style="display: none;">
+        <h2>Our Mission</h2>
+          <p>To provide innovative identity management, legal technology, and enterprise solutions that enhance security, efficiency, and growth for our clients.</p>
+
+          <h2>Our Vision</h2>
+          <p>To be a trusted global leader in identity management and enterprise consulting, known for excellence, innovation, and measurable results.</p>
+
+          <h2>Our Core Values</h2>
+          <ul>
+            <li><strong>Integrity</strong> – We build trust through transparency and accountability.</li>
+            <li><strong>Excellence</strong> – We deliver world-class solutions with measurable impact.</li>
+            <li><strong>Innovation</strong> – We embrace emerging technologies to solve modern challenges.</li>
+            <li><strong>Collaboration</strong> – We partner with clients and global leaders to drive success.</li>
+            <li><strong>Impact</strong> – We measure success by the transformation we create.</li>
+          </ul>
+
+          <h2>What We Do</h2>
+          <ul>
+            <li><strong>Identity Management & Technology</strong><br>
+              - Digital identity management systems<br>
+              - Smart card technology & token-based enterprise solutions<br>
+              - Mobile applications development<br>
+              - End-to-end service-oriented technology infrastructure</li>
+            <li><strong>Consulting & Advisory</strong><br>
+              - Project and procurement management<br>
+              - Research, legal, and financial consulting<br>
+              - Forensic analysis with strong legal bias</li>
+            <li><strong>Training & Capacity Building</strong><br>
+              - Professional certifications<br>
+              - Tailored workshops and skills development programs</li>
+            <li><strong>Legal Technology (via Kevon & Partners)</strong><br>
+              - Legal IT solutions and training<br>
+              - Legal documentation & artificial intelligence<br>
+              - Digital evidence, e-discovery, and cyber forensics</li>
+          </ul>
+
+            <h2>Our Partnerships</h2>
+            <p>KCL maintains strong collaborations with global leaders in biometrics and original equipment manufacturers (OEMs), while also leveraging local innovations to deliver high-quality, scalable, and cost-effective solutions.</p>
+               <p>At Kevonne Consults, we don’t just deliver services, we build long-term partnerships with clients to ensure their evolving needs are met with precision, innovation, and measurable results.</p>
+              
+
+            
+    </span>
+              
+            <button type="button" onclick="toggleReadMore()" id="readMoreBtn" class="about-btn" aria-controls="moreText" aria-expanded="false">Read More</button>
+        </div>
+    </div>
+  </section>
+
+  <script>
+ function toggleReadMore() {
+    const dots = document.getElementById("dots");
+    const moreText = document.getElementById("moreText");
+    const btnText = document.getElementById("readMoreBtn");
+
+    if (dots.style.display === "none") {
+      dots.style.display = "inline";
+      moreText.style.display = "none";
+btnText.innerHTML = "Read More";
+    } else {
+      dots.style.display = "none";
+      moreText.style.display = "inline";
+      btnText.innerHTML = "Read Less";
+    }
+    btnText.setAttribute("aria-expanded", dots.style.display === "none");
+  }
+</script>
+            
+          
+    
+
+    
+
+  </div>
+
+
+
+  <!-- Footer -->
+    <footer class="footer">
+  <div class="footer-content">
+    <h3><span class="highlight">Office Address:</span></h3>
+     <p>
+      <strong>Apartment 4, Block A<br>
+       No 1, Kumasi Crescent, Off Aminu Kano Crescent,<br>
+       Wuse 2, Abuja 
+    </p>
+
+    <h4><span class="highlight">Contact Us</span></h4>
+    <p>+234 (0) 9082657838<br>
+  <a href="mailto:info@kevonneconsults.ng">info@kevonneconsults.ng</a> <br>
+    <a href="mailto: kevonneconsultsltd@gmail.com">kevonneconsultsltd@gmail.com</a></p>
+  </strong>
+        <h4 class="social-title">Social Media</h4>
+        <ul class="social-icons">
+          <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+          <li><a href=""><i class="fab fa-facebook-f"></i> Facebook</a></li>
+          <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+          <li><a href="#"><i class="fab fa-tiktok"></i> TikTok</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025, Kevonne Consults Limited</p>
+        <p>All rights reserved.</p>
+      </div>
+  </footer>
+ <script>
+    function toggleMenu() {
+      const isOpen = document.getElementById("navLinks").classList.toggle("show");
+      document.querySelector(".menu-icon").setAttribute("aria-expanded", isOpen);
+    }
+  </script>
+</body>
+</html>
+</body>
+</html>

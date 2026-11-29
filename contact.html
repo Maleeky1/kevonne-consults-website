@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Kevonne Consult</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="design.css">
+  <script defer src="main.js"></script>
+  
+</head>
+<body>
+
+  <!-- Navbar -->
+ <nav class="navbar">
+    <div class="logo">
+      <img src="images/Logo.png" alt="Logo" />
+    </div>
+    <button class="menu-icon" type="button" aria-controls="navLinks" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="about.html">ABOUT US</a></li>
+      <li><a href="solution.html">OUR SOLUTIONS</a></li>
+      <li class="dropdown">
+      <a href="#">ENROLLMENT CENTERS ▾</a>
+      <ul class="dropdown-content">
+        <li><a href="local.html">Local Centers</a></li>
+        <li><a href="diaspora.html">Diaspora Centers</a></li>
+      </ul>
+    </li>
+      <li><a href="contact.html">CONTACT US</a></li>
+    </ul>
+  </nav>
+  <div class="image-container">
+      <img src="images/contact.jpeg" style="width: 100%; height: 500px; object-fit: cover; display: block;" alt="About Image" class="about-img">
+  </div>
+    <div class="contact-container contact-page-shell">
+  
+  
+
+    <section class="contact-wrapper">
+  <div class="map">
+    <iframe src="https://www.google.com/maps?q=KEVONNE+Consults+Limited&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+
+  <div class="contact-container">
+    <form class="contact-form">
+      <input type="text" placeholder="Name" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+</div>
+    </div>
+    </div>
+
+
+  <!-- Footer -->
+    <footer class="footer">
+  <div class="footer-content">
+    <h3><span class="highlight">Office Address:</span></h3>
+     <p>
+      <strong>Apartment 4, Block A<br>
+       No 1, Kumasi Crescent, Off Aminu Kano Crescent,<br>
+       Wuse 2, Abuja 
+    </p>
+
+    <h4><span class="highlight">Contact Us</span></h4>
+    <p>+234 (0) 9082657838<br>
+    <a href="mailto:info@kevonneconsults.ng">info@kevonneconsults.ng</a></p>
+    <a href="mailto:kevonneconsultsltd@gmail.com">kevonneconsultltd@gmail.com</a></p>
+  </strong>
+
+    <h4 class="social-title">Social Media</h4>
+    <ul class="social-icons">
+      <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+      <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+      <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+      <li><a href="#"><i class="fab fa-tiktok"></i> TikTok</a></li>
+    </ul>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025, Kevonne Consults Limited</p>
+    <p>All rights reserved.</p>
+  </div>
+</footer>
+  <script>
+    function toggleMenu() {
+      const isOpen = document.getElementById("navLinks").classList.toggle("show");
+      document.querySelector(".menu-icon").setAttribute("aria-expanded", isOpen);
+    }
+  </script>
+</body>
+</html>
